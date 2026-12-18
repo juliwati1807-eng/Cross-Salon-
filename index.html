@@ -1,48 +1,92 @@
-<!-- SUMBER: Modul Praktikum HTML5, bagian 5 (Kode Lengkap). Hanya acuan, ketik ulang sendiri. -->
 <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Profil Mahasiswa</title>
+<title>Cross Salon</title>
+<meta name="description" content="Cross Salon: potong rambut, perawatan, dan pewarnaan. Pesan jadwal lewat WhatsApp.">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
-<h1>[Nama Lengkap]</h1>
-<p>NIM: [NIM] | Ilmu Komputer – Semester 3</p>
+<h1>Cross Salon</h1>
+<p>Potong, rawat, warnai.</p>
 </header>
 
 <nav>
-<ul>
+<ul class="menu">
 <li><a href="#beranda">Beranda</a></li>
+<li><a href="#layanan">Layanan</a></li>
 <li><a href="#tentang">Tentang</a></li>
 <li><a href="#kontak">Kontak</a></li>
 </ul>
 </nav>
 
+<div class="isi">
 <main>
 <section id="beranda">
-<h2>Selamat Datang</h2>
-<p>Halo, nama saya [Nama]. Saya mahasiswa Ilmu Komputer.</p>
+<h2>Potongan rapi, selesai tepat waktu</h2>
+<p>Cross Salon melayani potong rambut, perawatan, dan pewarnaan. Datang langsung atau pesan jadwal lewat WhatsApp.</p>
+<p id="status-buka" class="status"></p>
+<a class="tombol" href="https://wa.me/6281200000000">Pesan lewat WhatsApp</a>
+</section>
+
+<section id="layanan">
+<h2>Layanan dan harga</h2>
+<div class="galeri">
+<article class="kartu">
+<h3>Potong rambut</h3>
+<p>Konsultasi gaya, keramas, potong, dan penataan akhir. Cocok untuk perawatan rutin tiap bulan.</p>
+<p class="harga">Rp50.000</p>
+</article>
+<article class="kartu">
+<h3>Creambath</h3>
+<p>Pijat kepala dan masker nutrisi.</p>
+<p class="harga">Rp80.000</p>
+</article>
+<article class="kartu">
+<h3>Pewarnaan</h3>
+<p>Warna merata, sesuai pilihanmu.</p>
+<p class="harga">Rp150.000</p>
+</article>
+<article class="kartu">
+<h3>Hair spa</h3>
+<p>Perawatan untuk rambut kering dan rusak.</p>
+<p class="harga">Rp120.000</p>
+</article>
+<article class="kartu">
+<h3>Smoothing</h3>
+<p>Rambut lebih lurus dan mudah diatur.</p>
+<p class="harga">Rp300.000</p>
+</article>
+</div>
 </section>
 
 <section id="tentang">
-<h2>Tentang Saya</h2>
-<p>Saya tertarik pada pengembangan web dan pemrograman.</p>
+<h2>Tentang Cross Salon</h2>
+<p>Kami salon rambut yang mengutamakan hasil rapi dan jadwal yang tepat. Setiap pelanggan dilayani satu per satu, tanpa terburu-buru.</p>
+</section>
+
+<section id="kontak">
+<h2>Kontak</h2>
+<p>WhatsApp: <a href="https://wa.me/6281200000000">0812-0000-0000</a></p>
+<p>Alamat: Jl. [nama jalan] No. [nomor]</p>
 </section>
 </main>
 
 <aside>
-<h3>Skill & Minat</h3>
+<h3>Jam buka</h3>
 <ul>
-<li>HTML & CSS</li>
-<li>JavaScript</li>
-<li>Python</li>
+<li>Senin sampai Sabtu: 09.00 sampai 20.00</li>
+<li>Minggu: 10.00 sampai 16.00</li>
 </ul>
 </aside>
+</div>
 
 <footer>
-<p>&copy; 2026 – [Nama] | NIM: [NIM]</p>
+<p>&copy; 2026 Cross Salon</p>
 </footer>
+
+<script src="script.js" defer></script>
 </body>
 </html>
