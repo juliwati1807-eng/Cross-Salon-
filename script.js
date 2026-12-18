@@ -1,13 +1,14 @@
-// script.js – interaksi untuk halaman "Profil Mahasiswa"
-// Pasang di HTML sebelum </body>:  <script src="script.js" defer></script>
+// script.js – interaksi untuk website Cross Salon
+// Dipasang di HTML sebelum </body>:  <script src="script.js" defer></script>
 
 document.addEventListener("DOMContentLoaded", function () {
   salamSesuaiWaktu();
+  tampilkanStatusBuka();
   tandaiMenuAktif();
   buatTombolModeGelap();
 });
 
-// 1. Salam otomatis sesuai jam (ditaruh di bawah judul "Selamat Datang")
+// 1. Salam otomatis sesuai jam (ditaruh di bawah judul bagian Beranda)
 function salamSesuaiWaktu() {
   var jam = new Date().getHours();
   var salam;
@@ -24,12 +25,27 @@ function salamSesuaiWaktu() {
 
   var beranda = document.querySelector("#beranda");
   var p = document.createElement("p");
-  p.textContent = salam + "! Terima kasih sudah berkunjung.";
-  p.className = "penting"; // memakai class .penting dari CSS
-  beranda.appendChild(p);
+  p.textContent = salam + "! Selamat datang di Cross Salon.";
+  p.className = "penting";
+  beranda.insertBefore(p, beranda.querySelector("h2").nextSibling);
 }
 
-// 2. Menu navigasi ikut menyala sesuai bagian yang sedang dilihat
+// 2. Status buka atau tutup berdasarkan hari dan jam (waktu di perangkat pengunjung)
+function tampilkanStatusBuka() {
+  var hari = new Date().getDay(); // 0 = Minggu
+  var jam = new Date().getHours();
+  var buka = hari === 0 ? 10 : 9;
+  var tutup = hari === 0 ? 16 : 20;
+  var elemen = document.querySelector("#status-buka");
+
+  if (jam >= buka && jam < tutup) {
+    elemen.textContent = "Buka sekarang, tutup pukul " + tutup + ".00";
+  } else {
+    elemen.textContent = "Sedang tutup. Lihat jam buka di samping.";
+  }
+}
+
+// 3. Menu navigasi ikut menyala sesuai bagian yang sedang dilihat
 function tandaiMenuAktif() {
   var bagian = document.querySelectorAll("main section");
   var tautan = document.querySelectorAll("nav a");
@@ -53,7 +69,7 @@ function tandaiMenuAktif() {
   });
 }
 
-// 3. Tombol mode gelap / terang (pilihan disimpan di localStorage)
+// 4. Tombol mode gelap / terang (pilihan disimpan di localStorage)
 function buatTombolModeGelap() {
   var tombol = document.createElement("button");
   tombol.type = "button";
@@ -61,7 +77,7 @@ function buatTombolModeGelap() {
 
   function terapkan(gelap) {
     document.body.classList.toggle("gelap", gelap);
-    tombol.textContent = gelap ? "☀ Mode Terang" : "🌙 Mode Gelap";
+    tombol.textContent = gelap ? "Mode Terang" : "Mode Gelap";
   }
 
   terapkan(localStorage.getItem("tema") === "gelap");
