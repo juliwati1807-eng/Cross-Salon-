@@ -1,66 +1,147 @@
-/* SUMBER: slide "CSS - Cascading Style Sheets" (dosen). Hanya acuan: ganti nama, nilai, dan susunan sesuai objekmu. */
+/* Cross Salon: dikembangkan dari acuan CSS kuliah (box model, flexbox, grid, responsif) */
 
-/* Slide "Box model" */
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
-/* Slide "Hasil: warna dan tipografi" (warna ditulis di satu tempat) */
 :root {
   --warna-utama: #1d3557;
   --warna-aksen: #e63946;
-  --warna-latar: #f5f5f5;
-  --warna-teks: #222222;
+  --warna-latar: #f7f8fa;
+  --warna-teks: #16202e;
+  --permukaan: #ffffff;
+  --garis: #d0d7de;
 }
 
-/* Slide "Warna dan tipografi" */
-body { font-family: Arial, sans-serif;
-  color: #0f1b2d; line-height: 1.5; }
-
-/* Slide "Hasil: box model" */
-.kartu {
-  background: #ffffff;
-  border: 1px solid #d0d7de;
-  border-radius: 8px;
-  padding: 16px;
+/* Mode gelap: hanya mengganti nilai variabel */
+body.gelap {
+  --warna-utama: #0e1a2e;
+  --warna-aksen: #ff6b76;
+  --warna-latar: #111c2e;
+  --warna-teks: #e8edf5;
+  --permukaan: #1a2a45;
+  --garis: #2f4166;
 }
 
-/* Slide "Layout dengan Flexbox" */
-.menu {
+html { scroll-padding-top: 72px; }
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: var(--warna-teks);
+  background: var(--warna-latar);
+  line-height: 1.6;
+}
+
+h1, h2, h3 { font-family: Georgia, serif; line-height: 1.2; }
+
+a { color: var(--warna-aksen); }
+:focus-visible { outline: 3px solid var(--warna-aksen); outline-offset: 2px; }
+
+/* Header dan navigasi */
+header {
+  background: var(--warna-utama);
+  color: #ffffff;
+  padding: 28px 20px 8px;
+  text-align: center;
+}
+header h1 { margin: 0; font-size: 2.4rem; letter-spacing: 1px; }
+header p { margin: 4px 0 0; opacity: 0.85; }
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 16px;
+  flex-wrap: wrap;
+  padding: 10px 20px 18px;
+  color: #ffffff;
+  /* Garis miring merah, putih, biru seperti tiang barber: satu-satunya hiasan */
+  background:
+    repeating-linear-gradient(-45deg, var(--warna-aksen) 0 10px, #ffffff 10px 20px, #3a5a99 20px 30px) bottom / 100% 6px no-repeat,
+    var(--warna-utama);
 }
-
-/* Slide "Hasil: Flexbox" */
-.header { display: flex; justify-content: space-between; align-items: center; }
-.menu { display: flex; gap: 16px; }
-
-/* Slide "Properti position" */
-.header { position: sticky; top: 0; }
-
-/* Slide "Hasil: selector" */
-.penting {
-  color: #c1121f;
-  font-weight: bold;
-}
-nav a { text-decoration: none; }
+.menu { display: flex; gap: 16px; list-style: none; margin: 0; padding: 0; }
+nav a { color: #ffffff; text-decoration: none; padding: 4px 2px; }
 nav a:hover { text-decoration: underline; }
+nav a.aktif { border-bottom: 2px solid var(--warna-aksen); font-weight: bold; }
+nav button {
+  font: inherit;
+  color: #ffffff;
+  background: transparent;
+  border: 1px solid #ffffff;
+  border-radius: 6px;
+  padding: 4px 12px;
+  cursor: pointer;
+}
 
-/* Slide "Layout dengan CSS Grid" + "Hasil: CSS Grid" */
-.galeri {
+/* Isi halaman */
+.isi {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: 1fr;
   gap: 24px;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 24px 20px;
 }
-.kartu:first-child {
-  grid-column: span 2;
+section { margin-bottom: 40px; }
+section h2 { font-size: 1.7rem; margin-top: 0; }
+section p { max-width: 70ch; }
+
+.penting { color: var(--warna-aksen); font-weight: bold; }
+.status { font-weight: bold; }
+
+.tombol {
+  display: inline-block;
+  background: var(--warna-aksen);
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 6px;
 }
+.tombol:hover { filter: brightness(0.9); }
 
-/* Slide "Desain responsif" (mobile-first, jangan lupa meta viewport di HTML) */
-.galeri { grid-template-columns: 1fr; }
+/* Kartu layanan */
+.kartu {
+  background: var(--permukaan);
+  border: 1px solid var(--garis);
+  border-radius: 8px;
+  padding: 16px;
+}
+.kartu h3 { margin: 0 0 8px; }
+.kartu p { margin: 0 0 8px; }
+.harga { font-weight: bold; color: var(--warna-aksen); }
 
+.galeri { display: grid; grid-template-columns: 1fr; gap: 16px; }
+
+/* Jam buka */
+aside {
+  background: var(--permukaan);
+  border: 1px solid var(--garis);
+  border-left: 6px solid var(--warna-aksen);
+  border-radius: 8px;
+  padding: 16px;
+  align-self: start;
+}
+aside h3 { margin-top: 0; }
+aside ul { padding-left: 18px; margin-bottom: 0; }
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: var(--warna-utama);
+  color: #ffffff;
+}
+footer p { margin: 0; }
+
+/* Responsif: mobile-first, layar lebar di bawah ini */
 @media (min-width: 768px) {
+  .isi { grid-template-columns: 1fr 260px; }
   .galeri { grid-template-columns: repeat(3, 1fr); }
+  .kartu:first-child { grid-column: span 2; }
 }
