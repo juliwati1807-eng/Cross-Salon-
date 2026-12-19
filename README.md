@@ -48,7 +48,13 @@ lalu buka http://localhost:8000.
 
 Foto diambil dari tangkapan layar unggahan media sosial Cross Salon, lalu dipangkas (bar aplikasi dan tepi hitam dibuang) dan dikonversi ke WebP (total sekitar 0,8 MB). Setiap foto punya versi besar untuk tampilan penuh dan versi `-kecil` untuk daftar galeri.
 
-## Tim
+## Tentang proyek
 
-- cahya901
-- juliwati1807-eng
+Proyek ini dibuat sebagai tugas Ujian Akhir Semester (UAS) dan bahan praktik pembuatan website. Cross Salon di sini adalah contoh studi kasus, bukan situs resmi salon.
+
+## Anggota kelompok
+
+| Nama | Username GitHub |
+|---|---|
+| Nisardo Simaremare | [juliwati1807-eng](https://github.com/juliwati1807-eng) |
+| Putri Ch Sihombing | [cahya901](https://github.com/cahya901) |
