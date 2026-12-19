@@ -52,9 +52,32 @@ Foto diambil dari tangkapan layar unggahan media sosial Cross Salon, lalu dipang
 
 Proyek ini dibuat sebagai tugas Ujian Akhir Semester (UAS) dan bahan praktik pembuatan website. Cross Salon di sini adalah contoh studi kasus, bukan situs resmi salon.
 
+## Pemilik dan anggota Cross Salon
+
+Data studi kasus yang dipakai dalam proyek ini:
+
+| Peran | Nama |
+|---|---|
+| Pemilik | Tiur Simanjuntak |
+| Anggota | Renata Manalu |
+| Anggota | Cintia Simanjuntak |
+| Anggota | Jupani |
+| Anggota | Ika Aritonang |
+
 ## Anggota kelompok
 
 | Nama | Username GitHub |
 |---|---|
 | Nisardo Simaremare | [juliwati1807-eng](https://github.com/juliwati1807-eng) |
 | Putri Ch Sihombing | [cahya901](https://github.com/cahya901) |
+
+## Menjalankan dengan database (XAMPP)
+
+Data "Tim kami" di halaman kontak diambil dari database MySQL.
+
+1. Start Apache dan MySQL di XAMPP.
+2. Buka `http://localhost/phpmyadmin`, tab Import, pilih `cross_salon.sql`, lalu Import.
+3. Letakkan folder proyek di `C:\xampp\htdocs\` dan buka `http://localhost/NAMA-FOLDER/kontak.html`.
+4. Pengaturan koneksi ada di `koneksi.php` (bawaan XAMPP: user `root`, tanpa password).
+
+Kalau dibuka tanpa server PHP, halaman tetap tampil memakai data bawaan di HTML.

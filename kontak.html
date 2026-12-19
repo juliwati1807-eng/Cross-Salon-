@@ -52,27 +52,31 @@
 
 <section id="tim">
 <h2>Tim kami</h2>
-<!-- Ganti nama dan peran sesuai tim yang sebenarnya -->
 <div class="tim">
 <article class="kartu anggota">
-<div class="avatar" style="--h:210" aria-hidden="true">A</div>
-<h3>[Nama 1]</h3>
-<p class="meta">Pemilik / Stylist</p>
+<div class="avatar" style="--h:210" aria-hidden="true">T</div>
+<h3>Tiur Simanjuntak</h3>
+<p class="meta">Pemilik</p>
 </article>
 <article class="kartu anggota">
-<div class="avatar" style="--h:350" aria-hidden="true">B</div>
-<h3>[Nama 2]</h3>
-<p class="meta">Stylist</p>
+<div class="avatar" style="--h:350" aria-hidden="true">R</div>
+<h3>Renata Manalu</h3>
+<p class="meta">Anggota</p>
 </article>
 <article class="kartu anggota">
 <div class="avatar" style="--h:150" aria-hidden="true">C</div>
-<h3>[Nama 3]</h3>
-<p class="meta">Spesialis perawatan</p>
+<h3>Cintia Simanjuntak</h3>
+<p class="meta">Anggota</p>
 </article>
 <article class="kartu anggota">
-<div class="avatar" style="--h:30" aria-hidden="true">D</div>
-<h3>[Nama 4]</h3>
-<p class="meta">Admin pemesanan</p>
+<div class="avatar" style="--h:30" aria-hidden="true">J</div>
+<h3>Jupani</h3>
+<p class="meta">Anggota</p>
+</article>
+<article class="kartu anggota">
+<div class="avatar" style="--h:270" aria-hidden="true">I</div>
+<h3>Ika Aritonang</h3>
+<p class="meta">Anggota</p>
 </article>
 </div>
 </section>
@@ -98,5 +102,37 @@
 
 <script src="data/layanan.js" defer></script>
 <script src="assets/js/script.js" defer></script>
+<script>
+// Ambil data tim dari database lewat tim.php. Kalau gagal (misalnya dibuka tanpa server PHP),
+// kartu bawaan di HTML tetap dipakai.
+(function () {
+  var wadah = document.querySelector(".tim");
+  if (!wadah) return;
+  var warna = [210, 350, 150, 30, 270, 90, 190];
+  fetch("tim.php")
+    .then(function (r) { if (!r.ok) throw new Error("gagal"); return r.json(); })
+    .then(function (data) {
+      if (!Array.isArray(data) || !data.length) return;
+      wadah.innerHTML = "";
+      data.forEach(function (o, i) {
+        var kartu = document.createElement("article");
+        kartu.className = "kartu anggota";
+        var avatar = document.createElement("div");
+        avatar.className = "avatar";
+        avatar.style.setProperty("--h", warna[i % warna.length]);
+        avatar.setAttribute("aria-hidden", "true");
+        avatar.textContent = o.nama.charAt(0).toUpperCase();
+        var nama = document.createElement("h3");
+        nama.textContent = o.nama;
+        var peran = document.createElement("p");
+        peran.className = "meta";
+        peran.textContent = o.peran;
+        kartu.append(avatar, nama, peran);
+        wadah.appendChild(kartu);
+      });
+    })
+    .catch(function () {});
+})();
+</script>
 </body>
 </html>
