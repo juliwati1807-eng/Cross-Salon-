@@ -2,7 +2,7 @@
 // Dipasang di setiap HTML sebelum </body>:  <script src="script.js" defer></script>
 // Tiap fungsi mengecek elemennya dulu, jadi aman dijalankan di halaman mana pun.
 
-var NOMOR_WA = "6281200000000";
+var NOMOR_WA = "6282365326757";
 
 // Data layanan (LAYANAN) ada di data/layanan.js, dimuat sebelum file ini.
 
