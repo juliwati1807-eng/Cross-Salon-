@@ -3,74 +3,101 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cross Salon</title>
+<title>Cross Salon - Potong, rawat, warnai</title>
 <meta name="description" content="Cross Salon: potong rambut, perawatan, dan pewarnaan. Pesan jadwal lewat WhatsApp.">
+<link rel="icon" type="image/png" href="favicon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-<h1>Cross Salon</h1>
-<p>Potong, rawat, warnai.</p>
-</header>
-
-<nav>
+<header class="topbar">
+<div class="wadah">
+<a class="logo" href="index.html">Cross <span>Salon</span></a>
+<nav aria-label="Menu utama">
 <ul class="menu">
-<li><a href="#beranda">Beranda</a></li>
-<li><a href="#layanan">Layanan</a></li>
-<li><a href="#tentang">Tentang</a></li>
-<li><a href="#kontak">Kontak</a></li>
+<li><a href="index.html">Beranda</a></li>
+<li><a href="tentang.html">Tentang</a></li>
+<li><a href="katalog.html">Katalog</a></li>
+<li><a href="galeri.html">Galeri</a></li>
+<li><a href="fitur.html">Fitur</a></li>
+<li><a href="kontak.html">Kontak</a></li>
 </ul>
 </nav>
+</div>
+</header>
+
+<div class="wadah">
+<section class="hero" id="beranda">
+<div class="hero-grid">
+<div>
+<h1>Potongan rapi, selesai tepat waktu</h1>
+<p>Cross Salon melayani potong rambut, perawatan, dan pewarnaan. Datang langsung atau pesan jadwal lewat WhatsApp.</p>
+<p class="status-buka"></p>
+<p id="salam" class="penting"></p>
+<p>
+<a class="tombol" href="https://wa.me/6281200000000">Pesan lewat WhatsApp</a>
+<a class="tombol garis" href="katalog.html">Lihat katalog</a>
+</p>
+</div>
+<figure class="hero-foto">
+<img src="foto/papan-studio.webp" alt="Papan Studio Cross Salon" width="900" height="675" fetchpriority="high">
+</figure>
+</div>
+</section>
 
 <div class="isi">
 <main>
-<section id="beranda">
-<h2>Potongan rapi, selesai tepat waktu</h2>
-<p>Cross Salon melayani potong rambut, perawatan, dan pewarnaan. Datang langsung atau pesan jadwal lewat WhatsApp.</p>
-<p id="status-buka" class="status"></p>
-<a class="tombol" href="https://wa.me/6281200000000">Pesan lewat WhatsApp</a>
-</section>
-
-<section id="layanan">
-<h2>Layanan dan harga</h2>
-<div class="galeri">
-<article class="kartu">
+<section id="populer">
+<h2>Layanan favorit</h2>
+<div class="grid-kartu">
+<article class="kartu" >
 <h3>Potong rambut</h3>
-<p>Konsultasi gaya, keramas, potong, dan penataan akhir. Cocok untuk perawatan rutin tiap bulan.</p>
+<p>Konsultasi gaya, keramas, potong, dan penataan akhir.</p>
 <p class="harga">Rp50.000</p>
+<a class="tombol" href="detail.html?id=potong">Lihat detail</a>
 </article>
 <article class="kartu">
 <h3>Creambath</h3>
 <p>Pijat kepala dan masker nutrisi.</p>
 <p class="harga">Rp80.000</p>
+<a class="tombol" href="detail.html?id=creambath">Lihat detail</a>
 </article>
 <article class="kartu">
 <h3>Pewarnaan</h3>
 <p>Warna merata, sesuai pilihanmu.</p>
 <p class="harga">Rp150.000</p>
-</article>
-<article class="kartu">
-<h3>Hair spa</h3>
-<p>Perawatan untuk rambut kering dan rusak.</p>
-<p class="harga">Rp120.000</p>
-</article>
-<article class="kartu">
-<h3>Smoothing</h3>
-<p>Rambut lebih lurus dan mudah diatur.</p>
-<p class="harga">Rp300.000</p>
+<a class="tombol" href="detail.html?id=pewarnaan">Lihat detail</a>
 </article>
 </div>
+<p><a href="katalog.html">Lihat semua layanan dan harga</a></p>
 </section>
 
-<section id="tentang">
-<h2>Tentang Cross Salon</h2>
-<p>Kami salon rambut yang mengutamakan hasil rapi dan jadwal yang tepat. Setiap pelanggan dilayani satu per satu, tanpa terburu-buru.</p>
+<section id="hasil">
+<h2>Hasil kerja kami</h2>
+<div class="strip">
+<a href="galeri.html"><img src="foto/nail-biru-motif-kecil.webp" alt="Nail art biru bermotif" width="301" height="560" loading="lazy"></a>
+<a href="galeri.html"><img src="foto/warna-biru-kecil.webp" alt="Pewarnaan rambut biru" width="330" height="560" loading="lazy"></a>
+<a href="galeri.html"><img src="foto/potong-layer-kecil.webp" alt="Potongan layer rambut panjang" width="333" height="560" loading="lazy"></a>
+<a href="galeri.html"><img src="foto/keratin-smoothing-kecil.webp" alt="Hasil smoothing dan keratin" width="420" height="502" loading="lazy"></a>
+</div>
+<p><a href="galeri.html">Lihat semua foto di galeri</a></p>
 </section>
 
-<section id="kontak">
-<h2>Kontak</h2>
-<p>WhatsApp: <a href="https://wa.me/6281200000000">0812-0000-0000</a></p>
-<p>Alamat: Jl. [nama jalan] No. [nomor]</p>
+<section id="alasan">
+<h2>Kenapa Cross Salon</h2>
+<div class="grid-kartu">
+<div class="kartu">
+<h3>Hasil rapi</h3>
+<p>Kami mengutamakan potongan yang bersih dan sesuai permintaanmu.</p>
+</div>
+<div class="kartu">
+<h3>Jadwal tepat</h3>
+<p>Pesan lewat WhatsApp, datang sesuai jam yang disepakati.</p>
+</div>
+<div class="kartu">
+<h3>Satu per satu</h3>
+<p>Setiap pelanggan dilayani tanpa terburu-buru.</p>
+</div>
+</div>
 </section>
 </main>
 
@@ -82,9 +109,13 @@
 </ul>
 </aside>
 </div>
+</div>
 
 <footer>
+<div class="wadah">
 <p>&copy; 2026 Cross Salon</p>
+<p>WhatsApp: <a href="https://wa.me/6281200000000">0812-0000-0000</a></p>
+</div>
 </footer>
 
 <script src="script.js" defer></script>

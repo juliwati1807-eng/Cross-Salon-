@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontak dan Tim - Cross Salon</title>
+<meta name="description" content="Hubungi Cross Salon lewat WhatsApp dan kenali tim kami.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+<div class="wadah">
+<a class="logo" href="index.html">Cross <span>Salon</span></a>
+<nav aria-label="Menu utama">
+<ul class="menu">
+<li><a href="index.html">Beranda</a></li>
+<li><a href="tentang.html">Tentang</a></li>
+<li><a href="katalog.html">Katalog</a></li>
+<li><a href="galeri.html">Galeri</a></li>
+<li><a href="fitur.html">Fitur</a></li>
+<li><a href="kontak.html">Kontak</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<div class="wadah">
+<div class="judul-halaman">
+<h1>Kontak dan tim</h1>
+<p>Hubungi kami, atau kenali orang-orang di balik Cross Salon.</p>
+</div>
+
+<div class="isi">
+<main>
+<section id="kontak">
+<h2>Hubungi kami</h2>
+<p>WhatsApp: <a href="https://wa.me/6281200000000">0812-0000-0000</a></p>
+<p>Alamat: Jl. [nama jalan] No. [nomor]</p>
+
+<form id="form-kontak" novalidate>
+<label>Nama
+<input type="text" name="nama" autocomplete="name" required>
+</label>
+<label>Pesan
+<textarea name="pesan" rows="4" required></textarea>
+</label>
+<p class="galat" id="galat-kontak" role="alert"></p>
+<button type="submit" class="tombol">Kirim lewat WhatsApp</button>
+</form>
+</section>
+
+<section id="tim">
+<h2>Tim kami</h2>
+<!-- Ganti nama dan peran sesuai tim yang sebenarnya -->
+<div class="tim">
+<article class="kartu anggota">
+<div class="avatar" style="--h:210" aria-hidden="true">A</div>
+<h3>[Nama 1]</h3>
+<p class="meta">Pemilik / Stylist</p>
+</article>
+<article class="kartu anggota">
+<div class="avatar" style="--h:350" aria-hidden="true">B</div>
+<h3>[Nama 2]</h3>
+<p class="meta">Stylist</p>
+</article>
+<article class="kartu anggota">
+<div class="avatar" style="--h:150" aria-hidden="true">C</div>
+<h3>[Nama 3]</h3>
+<p class="meta">Spesialis perawatan</p>
+</article>
+<article class="kartu anggota">
+<div class="avatar" style="--h:30" aria-hidden="true">D</div>
+<h3>[Nama 4]</h3>
+<p class="meta">Admin pemesanan</p>
+</article>
+</div>
+</section>
+</main>
+
+<aside>
+<h3>Jam buka</h3>
+<p class="status-buka"></p>
+<ul>
+<li>Senin sampai Sabtu: 09.00 sampai 20.00</li>
+<li>Minggu: 10.00 sampai 16.00</li>
+</ul>
+</aside>
+</div>
+</div>
+
+<footer>
+<div class="wadah">
+<p>&copy; 2026 Cross Salon</p>
+<p>WhatsApp: <a href="https://wa.me/6281200000000">0812-0000-0000</a></p>
+</div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>

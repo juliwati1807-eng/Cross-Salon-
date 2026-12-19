@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Detail Layanan - Cross Salon</title>
+<meta name="description" content="Detail layanan Cross Salon: isi layanan, harga, dan estimasi durasi.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+<div class="wadah">
+<a class="logo" href="index.html">Cross <span>Salon</span></a>
+<nav aria-label="Menu utama">
+<ul class="menu">
+<li><a href="index.html">Beranda</a></li>
+<li><a href="tentang.html">Tentang</a></li>
+<li><a href="katalog.html">Katalog</a></li>
+<li><a href="galeri.html">Galeri</a></li>
+<li><a href="fitur.html">Fitur</a></li>
+<li><a href="kontak.html">Kontak</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<div class="wadah">
+<main>
+<p class="remah"><a href="katalog.html">Katalog</a> &rsaquo; <span id="d-remah">Detail</span></p>
+
+<div id="detail-tidak-ada" hidden>
+<div class="judul-halaman">
+<h1>Layanan tidak ditemukan</h1>
+<p>Alamat yang kamu buka tidak cocok dengan layanan mana pun. <a href="katalog.html">Kembali ke katalog</a>.</p>
+</div>
+</div>
+
+<div id="detail-isi">
+<div class="judul-halaman">
+<h1 id="d-nama">Memuat...</h1>
+<p id="d-deskripsi"></p>
+</div>
+
+<div class="rincian">
+<section>
+<h2>Yang kamu dapat</h2>
+<ul id="d-termasuk"></ul>
+<h2>Cocok untuk</h2>
+<p id="d-cocok"></p>
+<noscript><p>Halaman ini membutuhkan JavaScript untuk menampilkan detail layanan. Lihat <a href="katalog.html">katalog</a>.</p></noscript>
+</section>
+
+<aside>
+<h3>Harga</h3>
+<p class="harga" id="d-harga" style="font-size:1.6rem;margin:0;"></p>
+<p class="meta" id="d-durasi"></p>
+<p><a class="tombol" id="d-wa" href="https://wa.me/6281200000000">Pesan lewat WhatsApp</a></p>
+<h3>Layanan lain</h3>
+<ul id="d-lain"></ul>
+</aside>
+</div>
+</div>
+</main>
+</div>
+
+<footer>
+<div class="wadah">
+<p>&copy; 2026 Cross Salon</p>
+<p>WhatsApp: <a href="https://wa.me/6281200000000">0812-0000-0000</a></p>
+</div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>

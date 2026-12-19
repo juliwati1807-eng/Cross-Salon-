@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Katalog Layanan - Cross Salon</title>
+<meta name="description" content="Katalog layanan dan harga Cross Salon: potong rambut, creambath, pewarnaan, hair spa, smoothing.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+<div class="wadah">
+<a class="logo" href="index.html">Cross <span>Salon</span></a>
+<nav aria-label="Menu utama">
+<ul class="menu">
+<li><a href="index.html">Beranda</a></li>
+<li><a href="tentang.html">Tentang</a></li>
+<li><a href="katalog.html">Katalog</a></li>
+<li><a href="galeri.html">Galeri</a></li>
+<li><a href="fitur.html">Fitur</a></li>
+<li><a href="kontak.html">Kontak</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<div class="wadah">
+<div class="judul-halaman">
+<h1>Katalog layanan</h1>
+<p>Lima layanan dengan harga jelas. Klik detail untuk melihat isi layanan.</p>
+</div>
+
+<main>
+<div class="alat">
+<button type="button" class="filter" data-filter="semua" aria-pressed="true">Semua</button>
+<button type="button" class="filter" data-filter="potong" aria-pressed="false">Potong</button>
+<button type="button" class="filter" data-filter="perawatan" aria-pressed="false">Perawatan</button>
+<button type="button" class="filter" data-filter="warna" aria-pressed="false">Warna</button>
+<label for="urut" style="display:flex;align-items:center;gap:8px;font-weight:normal;margin-left:auto;">
+Urutkan
+<select id="urut" style="width:auto;">
+<option value="asli">Bawaan</option>
+<option value="murah">Harga terendah</option>
+<option value="mahal">Harga tertinggi</option>
+</select>
+</label>
+</div>
+
+<div class="grid-kartu" id="daftar-katalog">
+<article class="kartu" data-kategori="potong" data-harga="50000" data-urutan="1">
+<span class="label-kecil">Potong</span>
+<h3>Potong rambut</h3>
+<p>Konsultasi gaya, keramas, potong, dan penataan akhir. Cocok untuk perawatan rutin tiap bulan.</p>
+<p class="harga">Rp50.000</p>
+<a class="tombol" href="detail.html?id=potong">Lihat detail</a>
+</article>
+<article class="kartu" data-kategori="perawatan" data-harga="80000" data-urutan="2">
+<span class="label-kecil">Perawatan</span>
+<h3>Creambath</h3>
+<p>Pijat kepala dan masker nutrisi.</p>
+<p class="harga">Rp80.000</p>
+<a class="tombol" href="detail.html?id=creambath">Lihat detail</a>
+</article>
+<article class="kartu" data-kategori="warna" data-harga="150000" data-urutan="3">
+<span class="label-kecil">Warna</span>
+<h3>Pewarnaan</h3>
+<p>Warna merata, sesuai pilihanmu.</p>
+<p class="harga">Rp150.000</p>
+<a class="tombol" href="detail.html?id=pewarnaan">Lihat detail</a>
+</article>
+<article class="kartu" data-kategori="perawatan" data-harga="120000" data-urutan="4">
+<span class="label-kecil">Perawatan</span>
+<h3>Hair spa</h3>
+<p>Perawatan untuk rambut kering dan rusak.</p>
+<p class="harga">Rp120.000</p>
+<a class="tombol" href="detail.html?id=hairspa">Lihat detail</a>
+</article>
+<article class="kartu" data-kategori="perawatan" data-harga="300000" data-urutan="5">
+<span class="label-kecil">Perawatan</span>
+<h3>Smoothing</h3>
+<p>Rambut lebih lurus dan mudah diatur.</p>
+<p class="harga">Rp300.000</p>
+<a class="tombol" href="detail.html?id=smoothing">Lihat detail</a>
+</article>
+</div>
+<p id="kosong" hidden>Tidak ada layanan di kategori ini.</p>
+</main>
+</div>
+
+<footer>
+<div class="wadah">
+<p>&copy; 2026 Cross Salon</p>
+<p>WhatsApp: <a href="https://wa.me/6281200000000">0812-0000-0000</a></p>
+</div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>

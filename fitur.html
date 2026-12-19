@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fitur Interaktif - Cross Salon</title>
+<meta name="description" content="Hitung biaya layanan, cek jam buka, dan pesan jadwal Cross Salon lewat WhatsApp.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+<div class="wadah">
+<a class="logo" href="index.html">Cross <span>Salon</span></a>
+<nav aria-label="Menu utama">
+<ul class="menu">
+<li><a href="index.html">Beranda</a></li>
+<li><a href="tentang.html">Tentang</a></li>
+<li><a href="katalog.html">Katalog</a></li>
+<li><a href="galeri.html">Galeri</a></li>
+<li><a href="fitur.html">Fitur</a></li>
+<li><a href="kontak.html">Kontak</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<div class="wadah">
+<div class="judul-halaman">
+<h1>Fitur interaktif</h1>
+<p>Hitung biaya, cek apakah salon sedang buka, lalu pesan jadwal.</p>
+<p class="status-buka" style="margin-top:12px;"></p>
+</div>
+
+<main>
+<section id="kalkulator">
+<h2>Kalkulator biaya</h2>
+<div class="dua-kolom">
+<fieldset class="pilihan" id="pilihan-layanan">
+<legend class="meta">Centang layanan yang kamu mau</legend>
+</fieldset>
+<div class="ringkasan" aria-live="polite">
+<p class="meta">Total biaya</p>
+<p class="total" id="total">Rp0</p>
+<p class="meta" id="total-durasi"></p>
+<p id="daftar-pilih"></p>
+<a class="tombol garis" id="pesan-paket" aria-disabled="true" role="button">Pesan paket ini</a>
+</div>
+</div>
+</section>
+
+<section id="pesan-jadwal">
+<h2>Pesan jadwal</h2>
+<p class="meta">Formulir ini membuka WhatsApp dengan pesan yang sudah terisi.</p>
+<form id="form-booking" novalidate>
+<label>Nama
+<input type="text" name="nama" autocomplete="name" required>
+</label>
+<label>Layanan
+<select name="layanan" required></select>
+</label>
+<label>Tanggal
+<input type="date" name="tanggal" required>
+</label>
+<label>Jam
+<input type="time" name="jam" required>
+</label>
+<label>Catatan (opsional)
+<textarea name="catatan" rows="3"></textarea>
+</label>
+<p class="galat" id="galat-booking" role="alert"></p>
+<button type="submit" class="tombol">Kirim lewat WhatsApp</button>
+</form>
+</section>
+
+<section id="tanya">
+<h2>Pertanyaan umum</h2>
+<details>
+<summary>Apakah harus pesan dulu?</summary>
+<p>Bisa datang langsung, tetapi pesan lewat WhatsApp lebih aman supaya kamu tidak menunggu.</p>
+</details>
+<details>
+<summary>Berapa lama tiap layanan?</summary>
+<p>Estimasi durasi tertera di halaman detail tiap layanan. Waktu sebenarnya bisa berbeda sesuai kondisi rambut.</p>
+</details>
+<details>
+<summary>Kapan salon buka?</summary>
+<p>Senin sampai Sabtu pukul 09.00 sampai 20.00, Minggu pukul 10.00 sampai 16.00.</p>
+</details>
+</section>
+</main>
+</div>
+
+<footer>
+<div class="wadah">
+<p>&copy; 2026 Cross Salon</p>
+<p>WhatsApp: <a href="https://wa.me/6281200000000">0812-0000-0000</a></p>
+</div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
